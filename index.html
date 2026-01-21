@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>World Bit (World 빛)</title>
+
+  <!-- =====================
+       EASY CUSTOMIZATION
+       Change colors, fonts, and images here
+  ====================== -->
+  <style>
+    :root {
+      --bg-color: #050507;
+      --primary-color: #e6e6e6;
+      --accent-color: #7f5af0;
+      --card-bg: #111118;
+      --font-main: 'Arial', sans-serif;
+      --font-title: 'Impact', 'Arial Black', sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font-main);
+      background:
+        linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.95)),
+        url('city-bg.jpg') center/cover fixed no-repeat;
+      color: var(--primary-color);
+      line-height: 1.6;
+    }
+
+    header {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background:
+        linear-gradient(180deg, rgba(0,0,0,0.75), rgba(0,0,0,0.95)),
+        repeating-linear-gradient(
+          45deg,
+          rgba(255,255,255,0.03) 0,
+          rgba(255,255,255,0.03) 1px,
+          transparent 1px,
+          transparent 6px
+        ),
+        url('dystopian-bg.jpg') center/cover no-repeat;
+      padding: 2rem;
+    }
+
+    header h1 {
+      font-family: var(--font-title);
+      font-size: clamp(3rem, 7vw, 5rem);
+      letter-spacing: 0.25em;
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+      text-shadow:
+        2px 2px 0 rgba(127,90,240,0.4),
+        -2px -2px 0 rgba(0,0,0,0.8);
+    }
+
+    header p {
+      max-width: 600px;
+      opacity: 0.85;
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(0,0,0,0.6);
+      backdrop-filter: blur(8px);
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 1rem;
+      z-index: 10;
+    }
+
+    nav a {
+      color: var(--primary-color);
+      text-decoration: none;
+      font-size: 0.9rem;
+      letter-spacing: 0.15em;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: var(--accent-color);
+    }
+
+    section {
+      padding: 5rem 10%;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 3rem;
+      letter-spacing: 0.2em;
+      font-size: 1.5rem;
+    }
+
+    .about {
+      max-width: 800px;
+      margin: auto;
+      text-align: center;
+      opacity: 0.9;
+    }
+
+    .members {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 2rem;
+    }
+
+    .member {
+      background: var(--card-bg);
+      padding: 2rem;
+      border-radius: 12px;
+      text-align: center;
+    }
+
+    .member img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 1rem;
+    }
+
+    .music {
+      display: grid;
+      gap: 1.5rem;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    .track {
+      background: var(--card-bg);
+      padding: 1.5rem;
+      border-radius: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .track span {
+      opacity: 0.85;
+    }
+
+    footer {
+      text-align: center;
+      padding: 3rem 1rem;
+      opacity: 0.6;
+      font-size: 0.8rem;
+    }
+
+    @media (max-width: 600px) {
+      section {
+        padding: 4rem 6%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <a href="#home">HOME</a>
+    <a href="#about">ABOUT</a>
+    <a href="#members">MEMBERS</a>
+    <a href="#music">MUSIC</a>
+  </nav>
+
+  <!-- HERO -->
+  <header id="home">
+    <h1>WORLD BIT</h1>
+    <p>World Bit (World 빛) • Global sound • Light that connects cultures</p>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>ABOUT</h2>
+    <p class="about">
+      In 2026, a new group of five teenagers comes together to prove that anything is possible.
+      They aren’t seeking fame; instead, they aim to showcase their talents through self-produced
+      and self-composed music built around a dystopian concept. <br><br>
+      World Bit (World 빛), featuring Gigi, Jiseong, Moino, Suni, and Nini, fuses electronic, rock,
+      and pop influences to create a unique and captivating sound—using light (빛) as a symbol of
+      connection in a fractured world.
+    </p>
+  </section>
+
+  <!-- MEMBERS -->
+  <section id="members">
+    <h2>MEMBERS</h2>
+    <div class="members">
+      <div class="member">
+        <img src="gigi.jpg" alt="Gigi">
+        <h3>Gigi</h3>
+        <p>Leader • Producer • Composer</p>
+      </div>
+      <div class="member">
+        <img src="nini.jpg" alt="Nini">
+        <h3>Nini</h3>
+        <p>Main Dancer • Vocalist</p>
+      </div>
+      <div class="member">
+        <img src="suni.jpg" alt="Suni">
+        <h3>Suni</h3>
+        <p>Producer • Vocalist</p>
+      </div>
+      <div class="member">
+        <img src="jiseong.jpg" alt="Jiseong">
+        <h3>Jiseong</h3>
+        <p>Composer • Dancer • Rapper</p>
+      </div>
+      <div class="member">
+        <img src="moino.jpg" alt="Moino">
+        <h3>Moino</h3>
+        <p>Vocalist</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MUSIC -->
+  <section id="music">
+    <h2>MUSIC</h2>
+    <div class="music">
+      <div class="track">
+        <span>Song Title</span>
+        <span>3:45</span>
+      </div>
+      <div class="track">
+        <span>Another Song</span>
+        <span>4:12</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <section id="socials">
+    <h2>FOLLOW WORLD BIT</h2>
+    <div style="text-align:center; line-height:2">
+      <p>YouTube: <a href="https://youtube.com/@worldbit_official?si=Ib3f7Wnc3T5_q8rG" target="_blank">@worldbit_official</a></p>
+      <p>Instagram: <a href="https://www.instagram.com/worldbit_official" target="_blank">@worldbit_official</a></p>
+      <p>TikTok: <a href="https://www.tiktok.com/@worldbit_oficial" target="_blank">@worldbit_official</a></p>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 World Bit (World 빛) • All rights reserved
+  </footer>
+
+</body>
+</html>
